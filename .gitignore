@@ -1,0 +1,11 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Never commit credentials or local config
+*.token
+*.key
+*.pem
+.env
